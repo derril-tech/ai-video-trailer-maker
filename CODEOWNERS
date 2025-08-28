@@ -1,0 +1,41 @@
+# Global owners
+* @derri
+
+# Frontend
+/frontend/ @derri
+
+# API
+/api/ @derri
+
+# Workers
+/workers/ @derri
+
+# Infrastructure
+/infra/ @derri
+
+# Documentation
+/docs/ @derri
+*.md @derri
+
+# Configuration files
+/.github/ @derri
+/.cursor/ @derri
+*.yml @derri
+*.yaml @derri
+*.toml @derri
+*.json @derri
+
+# Security and secrets
+.env* @derri
+*.key @derri
+*.pem @derri
+*.crt @derri
+
+# Database migrations
+/migrations/ @derri
+*.sql @derri
+
+# Tests
+/tests/ @derri
+*test* @derri
+*Test* @derri

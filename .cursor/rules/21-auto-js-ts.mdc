@@ -1,0 +1,89 @@
+# TypeScript/Node Quality & Build Setup
+
+## Project Structure
+```
+project/
+├── package.json           # Dependencies and scripts
+├── tsconfig.json          # TypeScript configuration
+├── src/                   # Source code
+├── dist/                  # Build output
+├── tests/                 # Test suite
+├── docs/                  # Documentation
+└── .env.example          # Environment template
+```
+
+## Dependencies & Build
+- **Node.js 20+** for runtime
+- **TypeScript 5+** for type safety
+- **ESLint** for linting with TypeScript rules
+- **Prettier** for code formatting
+- **tsx** for development server
+- **tsup** for production builds
+
+## Code Quality
+- **Strict TypeScript** configuration
+- **ESLint** with TypeScript and React rules
+- **Prettier** for consistent formatting
+- **Husky** for git hooks
+- **lint-staged** for pre-commit checks
+
+## Testing Strategy
+- **Vitest** for fast unit testing
+- **@testing-library/react** for component testing
+- **Playwright** for E2E testing
+- **MSW** for API mocking
+- **@vitest/coverage-v8** for coverage reporting
+
+## Framework & Libraries
+- **Next.js 14** for full-stack React
+- **React 18** with Server Components
+- **Tailwind CSS** for styling
+- **Zod** for runtime validation
+- **React Hook Form** for form handling
+- **TanStack Query** for data fetching
+
+## Development Workflow
+1. Create feature branch from main
+2. Write tests first (TDD approach)
+3. Implement feature with TypeScript
+4. Run quality checks: `npm run lint && npm run type-check`
+5. Update documentation
+6. Create pull request with conventional commit
+
+## Build & Deployment
+- **Vercel** for hosting and deployment
+- **GitHub Actions** for CI/CD
+- **Docker** for containerization
+- **Environment variables** for configuration
+- **Bundle analysis** with `@next/bundle-analyzer`
+
+## Performance & Monitoring
+- **Next.js Analytics** for performance monitoring
+- **Sentry** for error tracking
+- **OpenTelemetry** for distributed tracing
+- **Core Web Vitals** optimization
+- **Image optimization** with Next.js Image component
+
+## Security
+- **Content Security Policy** headers
+- **Helmet.js** for security middleware
+- **Input validation** with Zod schemas
+- **CORS** configuration
+- **Rate limiting** with middleware
+
+## Conventional Commits
+- `feat:` new features
+- `fix:` bug fixes
+- `docs:` documentation changes
+- `style:` formatting changes
+- `refactor:` code refactoring
+- `test:` test additions/changes
+- `chore:` maintenance tasks
+
+
+# TS/JS PRACTICES
+
+- Default to TypeScript; strict mode on.
+- Scripts: `dev`, `build`, `start`, `lint`, `test`.
+- Keep imports absolute via `paths` mapping; no deep relative spaghetti.
+- Small pure functions > massive utils; add JSDoc for public exports.

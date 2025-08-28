@@ -1,0 +1,75 @@
+# Lightweight Testing & Smoke Tests
+
+## Testing Philosophy
+- **Fast feedback** over comprehensive coverage
+- **Smoke tests** for critical user journeys
+- **Integration tests** for API boundaries
+- **Unit tests** for complex business logic
+- **E2E tests** for complete workflows
+
+## Test Structure
+```
+tests/
+├── unit/                   # Unit tests
+├── integration/           # API integration tests
+├── e2e/                   # End-to-end tests
+├── fixtures/              # Test data and mocks
+└── utils/                 # Test utilities
+```
+
+## Testing Tools
+- **Python**: pytest, pytest-asyncio, factory-boy
+- **TypeScript**: Vitest, @testing-library/react, Playwright
+- **API Testing**: httpx, responses, MSW
+- **Database**: pytest-postgresql, testcontainers
+- **Mocking**: unittest.mock, pytest-mock, MSW
+
+## Test Categories
+
+### Unit Tests
+- **Pure functions** with no side effects
+- **Business logic** validation
+- **Data transformations**
+- **Error handling** scenarios
+
+### Integration Tests
+- **API endpoints** with real database
+- **External service** integrations
+- **Authentication** flows
+- **Database** operations
+
+### E2E Tests
+- **Complete user workflows**
+- **Critical business paths**
+- **Cross-browser** compatibility
+- **Performance** benchmarks
+
+## Test Data Management
+- **Factory patterns** for test data generation
+- **Fixtures** for reusable test data
+- **Database seeding** for integration tests
+- **Mock services** for external dependencies
+
+## Quality Gates
+- **Unit tests** must pass before merge
+- **Integration tests** run on staging
+- **E2E tests** run on production-like environment
+- **Coverage thresholds** for critical paths
+- **Performance benchmarks** for key operations
+
+## Continuous Testing
+- **Pre-commit hooks** for unit tests
+- **CI pipeline** for all test types
+- **Parallel execution** for speed
+- **Test result reporting** and notifications
+- **Flaky test detection** and quarantine
+
+## Test Maintenance
+- **Regular test reviews** and cleanup
+- **Test data updates** with schema changes
+- **Mock service updates** with API changes
+- **Performance test** calibration
+- **Documentation** of test scenarios
+
+- For bug fixes, always add a regression test first.
+- Keep tests <2s locally when possible.
